@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    
+    
+    
+    <div class="container">
+
+    <h1>Counter App</h1>
+    <p>Son kiriting va boshqaring</p>
+
+    <div class="card">
+
+        <label>Son kiriting</label>
+
+        <input
+            type="number"
+            id="inputNumber"
+            placeholder="Son kiriting..."
+        >
+
+        <button id="sendBtn">
+            Qo'shish
+        </button>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>Joriy son</h2>
+
+        <div id="result">
+            0
+        </div>
+
+        <div class="buttons">
+
+            <button id="minus" class="minus">
+                −
+            </button>
+
+            <button id="color" class="color">
+                Rang
+            </button>
+
+            <button id="plus" class="plus">
+                +
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div id="colors" class="colors">
+
+    <div class="red" onclick="changeColor('red')"></div>
+
+    <div class="green" onclick="changeColor('lime')"></div>
+
+    <div class="blue" onclick="changeColor('dodgerblue')"></div>
+
+    <div class="yellow" onclick="changeColor('gold')"></div>
+
+    <div class="purple" onclick="changeColor('violet')"></div>
+
+    <div class="white" onclick="changeColor('white')"></div>
+
+</div>
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
